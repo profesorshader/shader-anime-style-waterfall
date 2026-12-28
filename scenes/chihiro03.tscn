@@ -1,0 +1,127 @@
+[gd_scene format=3 uid="uid://q1i0wee8vp10"]
+
+[ext_resource type="Material" uid="uid://dfsjeg5bg4gfm" path="res://materials/chihiro-no-mizu-03.tres" id="1_5mko5"]
+[ext_resource type="Material" uid="uid://fenlojfupuxx" path="res://materials/rock.tres" id="2_0q3tp"]
+[ext_resource type="ArrayMesh" uid="uid://dprmqxpe6l11w" path="res://models/Rock1.obj" id="3_gal8i"]
+[ext_resource type="ArrayMesh" uid="uid://crgbs50vfjhr7" path="res://models/Rock2.obj" id="4_to64x"]
+[ext_resource type="ArrayMesh" uid="uid://dm82oi24376oi" path="res://models/Rock3.obj" id="5_antkb"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_6taee"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_gal8i"]
+
+[sub_resource type="Sky" id="Sky_0q3tp"]
+sky_material = SubResource("ProceduralSkyMaterial_gal8i")
+
+[sub_resource type="Environment" id="Environment_6taee"]
+background_mode = 1
+sky = SubResource("Sky_0q3tp")
+ambient_light_source = 3
+glow_enabled = true
+
+[node name="Node3D" type="Node3D" unique_id=688888842]
+
+[node name="Water" type="MeshInstance3D" parent="." unique_id=1058079707]
+material_override = ExtResource("1_5mko5")
+mesh = SubResource("QuadMesh_6taee")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1275409905]
+transform = Transform3D(0.68050784, -0.10938266, -0.7245307, 0.7327154, 0.093346305, 0.6741029, -0.006103039, -0.98960704, 0.14366937, -0.03314495, 0, 0)
+shadow_enabled = true
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=719460153]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.65)
+far = 100.0
+
+[node name="Rock01" type="MeshInstance3D" parent="." unique_id=526157586]
+transform = Transform3D(0.18, 0, 0, 0, 0.055818178, -0.17112666, 0, 0.17112666, 0.055818178, 0.44677114, 0.08963832, -0.1617873)
+material_override = ExtResource("2_0q3tp")
+mesh = ExtResource("3_gal8i")
+
+[node name="Rock02" type="MeshInstance3D" parent="." unique_id=476770037]
+transform = Transform3D(0.07686495, -0.25660804, 0.03382467, 1.438812e-09, -0.035284717, -0.26768455, 0.25882775, 0.07620576, -0.010045027, 0.52369654, 0.35053447, -0.08987656)
+material_override = ExtResource("2_0q3tp")
+mesh = ExtResource("4_to64x")
+
+[node name="Rock18" type="MeshInstance3D" parent="." unique_id=624990414]
+transform = Transform3D(0.25543955, -0.086717874, 0.011430675, 8.6612345e-10, -0.035284713, -0.26768455, 0.087468006, 0.25324896, -0.033381894, -0.9230704, 0.107117325, -0.08987656)
+material_override = ExtResource("2_0q3tp")
+mesh = ExtResource("4_to64x")
+
+[node name="Rock17" type="MeshInstance3D" parent="." unique_id=624223308]
+transform = Transform3D(-0.17859674, 0.021326482, 0.0069562825, 0, 0.055818178, -0.17112666, -0.022432314, -0.16979258, -0.055383023, -0.875576, -0.36759123, 0.09497839)
+material_override = ExtResource("2_0q3tp")
+mesh = ExtResource("3_gal8i")
+
+[node name="Rock03" type="MeshInstance3D" parent="." unique_id=1701716695]
+transform = Transform3D(0.011661163, 0.17892796, -0.01577347, -0.0024635296, 0.015964502, 0.17927372, 0.17960496, -0.011398225, 0.0034831048, -0.5540913, -0.18808183, -0.06689435)
+material_override = ExtResource("2_0q3tp")
+mesh = ExtResource("5_antkb")
+
+[node name="Rock16" type="MeshInstance3D" parent="." unique_id=364827754]
+transform = Transform3D(-0.01806431, -0.17840712, 0.015639096, -0.0024635298, 0.015964504, 0.17927374, -0.1790743, 0.017777376, -0.0040438822, 0.8005385, 0.30692002, 0.0210841)
+material_override = ExtResource("2_0q3tp")
+mesh = ExtResource("5_antkb")
+
+[node name="Rock15" type="MeshInstance3D" parent="." unique_id=1686243768]
+transform = Transform3D(-0.26925156, -0.019918177, 0.002625506, 8.6612345e-10, -0.035284713, -0.26768455, 0.020090472, -0.26694247, 0.0351869, 0.77756786, -0.0073032677, 0.100360304)
+material_override = ExtResource("2_0q3tp")
+mesh = ExtResource("4_to64x")
+
+[node name="Rock14" type="MeshInstance3D" parent="." unique_id=1847273490]
+transform = Transform3D(0.11542808, -0.13130853, -0.042830277, 0, 0.055818178, -0.17112666, 0.1381172, 0.1097379, 0.035794362, 0.81186223, -0.3866727, -0.1617873)
+material_override = ExtResource("2_0q3tp")
+mesh = ExtResource("3_gal8i")
+
+[node name="Rock11" type="MeshInstance3D" parent="." unique_id=1828150980]
+transform = Transform3D(0.1154281, 0.13130851, 0.042830274, 0, 0.055818178, -0.17112666, -0.13811718, 0.10973791, 0.035794366, -0.8031834, -0.23166004, -0.1617873)
+material_override = ExtResource("2_0q3tp")
+mesh = ExtResource("3_gal8i")
+
+[node name="Rock04" type="MeshInstance3D" parent="." unique_id=826110616]
+transform = Transform3D(0.08242944, 0.15212859, 0.049621377, 0, 0.055818178, -0.17112666, -0.16001683, 0.078365974, 0.02556145, -0.5396136, 0.03321415, -0.20406851)
+material_override = ExtResource("2_0q3tp")
+mesh = ExtResource("3_gal8i")
+
+[node name="Rock09" type="MeshInstance3D" parent="." unique_id=732265998]
+transform = Transform3D(0.16467752, 0.00980283, 0.0031974898, -2.1857345e-09, 0.05116666, -0.1568661, -0.010311131, 0.15655951, 0.05106666, 0.10360613, -0.34014064, -0.20406851)
+material_override = ExtResource("2_0q3tp")
+mesh = ExtResource("3_gal8i")
+
+[node name="Rock08" type="MeshInstance3D" parent="." unique_id=1525306485]
+transform = Transform3D(0.16908625, -0.0586811, -0.019140637, -2.3844366e-09, 0.05581817, -0.17112665, 0.061723854, 0.16075091, 0.052433804, 0.5085262, -0.3869418, -0.17149034)
+material_override = ExtResource("2_0q3tp")
+mesh = ExtResource("3_gal8i")
+
+[node name="Rock12" type="MeshInstance3D" parent="." unique_id=1455025841]
+transform = Transform3D(0.062523946, -0.18820761, 0.18321754, 0.044709925, -0.17796233, -0.1980668, 0.25882778, 0.07620577, -0.010045027, -0.6619982, 0.17433861, -0.08987656)
+material_override = ExtResource("2_0q3tp")
+mesh = ExtResource("4_to64x")
+
+[node name="Rock10" type="MeshInstance3D" parent="." unique_id=1009223740]
+transform = Transform3D(0.15158322, -0.06461411, 0.008517099, 3.2559102e-09, -0.02156292, -0.16358496, 0.06517303, 0.15028325, -0.019809557, -0.17207141, 0.16206795, -0.13298854)
+material_override = ExtResource("2_0q3tp")
+mesh = ExtResource("4_to64x")
+
+[node name="Rock05" type="MeshInstance3D" parent="." unique_id=893887276]
+transform = Transform3D(0.19652055, 0.18355994, -0.024195869, 0, -0.035284717, -0.26768455, -0.18514775, 0.19483522, -0.025682116, -0.59941894, 0.33005628, -0.107896)
+material_override = ExtResource("2_0q3tp")
+mesh = ExtResource("4_to64x")
+
+[node name="Rock13" type="MeshInstance3D" parent="." unique_id=1526632592]
+transform = Transform3D(0.09826908, 0.011946312, -0.15033457, 0.14373179, 0.046901707, 0.097680114, 0.045654785, -0.17337103, 0.01606624, -0.8436641, 0.3735841, 0.11457887)
+material_override = ExtResource("2_0q3tp")
+mesh = ExtResource("5_antkb")
+
+[node name="Rock07" type="MeshInstance3D" parent="." unique_id=585094532]
+transform = Transform3D(-0.03017341, -0.1767897, 0.015328663, -0.0024635298, 0.015964504, 0.17927374, -0.17743587, 0.029841863, -0.005095722, 0.56429356, -0.18808183, -0.08194512)
+material_override = ExtResource("2_0q3tp")
+mesh = ExtResource("5_antkb")
+
+[node name="Rock06" type="MeshInstance3D" parent="." unique_id=1567495067]
+transform = Transform3D(-0.16961133, -0.060189825, 0.0030292156, -0.0024635287, 0.015964506, 0.17927375, -0.06021561, 0.16888551, -0.015866889, -0.5046195, -0.37348855, -0.15025687)
+material_override = ExtResource("2_0q3tp")
+mesh = ExtResource("5_antkb")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=274970773]
+environment = SubResource("Environment_6taee")

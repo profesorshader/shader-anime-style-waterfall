@@ -1,0 +1,49 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dij0bjpn8ojcg"]
+
+[ext_resource type="Shader" uid="uid://jl17j43461fb" path="res://shaders/chihiro-no-mizu-02.gdshader" id="1_y2q8q"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_gni3f"]
+frequency = 0.1
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_wa2qd"]
+noise = SubResource("FastNoiseLite_gni3f")
+seamless = true
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_5i6tn"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_ma4fy"]
+noise = SubResource("FastNoiseLite_5i6tn")
+seamless = true
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_ademc"]
+frequency = 0.03
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_drsdo"]
+noise = SubResource("FastNoiseLite_ademc")
+seamless = true
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_y2q8q")
+shader_parameter/base_color = Color(0.64, 0.75, 0.85, 1)
+shader_parameter/shadow_color = Color(0.51, 0.59, 0.69, 1)
+shader_parameter/bright_color = Color(0.95, 0.99, 1, 1)
+shader_parameter/overlay_color = Color(0.81, 0.9, 0.95, 1)
+shader_parameter/noise_shadow = SubResource("NoiseTexture2D_drsdo")
+shader_parameter/shadow_scale = Vector2(1, 0.1)
+shader_parameter/shadow_pow = 2.0
+shader_parameter/shadow_limit = 0.1
+shader_parameter/shadow_speed = 0.125
+shader_parameter/noise_bright = SubResource("NoiseTexture2D_wa2qd")
+shader_parameter/bright_scale = Vector2(1, 0.05)
+shader_parameter/bright_center = 0.25
+shader_parameter/bright_size = 0.5
+shader_parameter/bright_pow = 2.0
+shader_parameter/bright_limit = 1.5
+shader_parameter/bright_speed = 0.1
+shader_parameter/noise_overlay = SubResource("NoiseTexture2D_ma4fy")
+shader_parameter/overlay_scale = Vector2(1, 0.1)
+shader_parameter/overlay_pow = 200.0
+shader_parameter/overlay_limit = 0.5
+shader_parameter/overlay_speed = 0.2
+shader_parameter/overlay_opacity = 0.5
